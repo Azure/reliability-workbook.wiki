@@ -1,4 +1,2 @@
 - Explain parameters and overview page
-- Link to official documentation
-  - https://learn.microsoft.com/en-us/azure/advisor/advisor-how-to-improve-reliability
 - Mechanism of workbook(By using ARG to get resource information)
