@@ -1,7 +1,8 @@
 # Home
 - [[Get Started|Home]]
 
-# How to use each service workbook
+# Guides for Each Service Workbook
+- [[General|General]]
 - [[Compute|Compute]]
 - [[Containers|Containers]]
 - [[Databases|Databases]]
@@ -13,7 +14,7 @@
 - [[Service Alerts|Service Alerts]]
 
 # For Contributors
-- [[How to become a contributor|How to become a contributor]]
-- [[Structure of the workbook|structure]]
-- [[Development flow|development-flow]]
-- [[Implementation scenario]]
+- [[Becoming a Contributor|Becoming a Contributor]]
+- [[Workbook Structure|structure]]
+- [[Development Workflow|development-workflow]]
+- [[Implementation Scenarios]]
