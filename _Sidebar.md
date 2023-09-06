@@ -1,5 +1,5 @@
 # Home
-- [[Get Started|Get Started]]
+- [[Get Started|Home]]
 
 # How to use each service workbook
 - [[Compute|Compute]]
