@@ -24,14 +24,14 @@ Inspect the detailed status of each Storage Account.
 
 |Column|Description|Data source|
 |--------|-------------|-----------|
-|Subscription|Represents the Subscription.|ARG(`resources`) `subscriptionId`|
-|Kind|Indicates the type (e.g., Storage, File Storage).<br>The following are marked with an alert icon as they are not recommended:<br>- storage: Indicates usage of Storage V1.|ARG(`resources`) `kind`|
-|State|Represents the provisioning state.|ARG(`resources`) `properties.provisioningState`|
-|Location|Indicates the deployment location.|ARG(`resources`) `location`|
-|Resource Group|Represents the deployed Resource Group.|ARG(`resources`) `resourceGroup`|
-|Read Replication|Indicates whether RA-GRS is being used. There are three types: Not Applicable, Configured, and Not Configured.<br>The following are marked with an alert icon as they are not recommended:<br>- Not Configured: Indicates that RA-GRS is not being used.|ARG(`resources`) `sku.name`|
-|Replication Type|Indicates the type of replication (e.g., LRS, ZRS).|ARG(`resources`) `sku.name`|
-|Environment|Represents the value of the `Environment` tag attached to the resource.|ARG(`resources`) `tags`|
+|Subscription|Represents the Subscription.|ARG(`resources.subscriptionId`)|
+|Kind|Indicates the type (e.g., Storage, File Storage).<br>The following are marked with an alert icon as they are not recommended:<br>- storage: Indicates usage of Storage V1.|ARG(`resources.kind`)|
+|State|Represents the provisioning state.|ARG(`resources.properties.provisioningState`)|
+|Location|Indicates the deployment location.|ARG(`resources.location`)|
+|Resource Group|Represents the deployed Resource Group.|ARG(`resources.resourceGroup`)|
+|Read Replication|Indicates whether RA-GRS is being used. There are three types: Not Applicable, Configured, and Not Configured.<br>The following are marked with an alert icon as they are not recommended:<br>- Not Configured: Indicates that RA-GRS is not being used.|ARG(`resources.sku.name`)|
+|Replication Type|Indicates the type of replication (e.g., LRS, ZRS).|ARG(`resources.sku.name`)|
+|Environment|Represents the value of the `Environment` tag attached to the resource.|ARG(`resources.tags`)|
 
 ## Classic storage account
 
