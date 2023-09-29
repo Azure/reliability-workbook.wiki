@@ -23,3 +23,19 @@ In the Summary, you can review an overview of non-recommended options on the Pos
 |No Availability Zone|Indicates the count of datbases that do not span across zones.|Enable high availability first on the database, and then select a zone option. Select a computer tier of General Purpose or Memory Optimized for availabilty zone options.|
 |No High Availability|Indicates the count of databases that do not have high availabilty options enabed.|Enable high availability on the database. Select a computer tier of General Purpose or Memory Optimized for availabilty zone options..|
 |No Geo Backup|Indicates the count of databases that do not have automatic geo redundant backups created.|Configure backups for geo redundancy.|[PostgreSQL](https://github.com/Azure/reliability-workbook/wiki/Databases#postgresql)
+## Detail of resources
+
+Inspect the detailed status of each Storage Account.
+
+|Column|Description|Data source|
+|--------|-------------|-----------|
+|Subscription|Represents the Subscription.|ARG(`resources.subscriptionId`)|
+|Sku Name|Indicates the type (e.g., Storage, File Storage).<br>The following are marked with an alert icon as they are not recommended:<br>- storage: Indicates usage of Storage V1.|ARG(`resources.sku`)|
+|Status|Represents the provisioning state.|ARG(`resources.properties.state`)|
+|Location|Indicates the deployment location.|ARG(`resources.location`)|
+|Resource Group|Represents the deployed Resource Group.|ARG(`resources.resourceGroup`)|
+|AvailabiltyZone|Indicates whether zones are used. There are three types: Not Applicable, Configured, and Not Configured.<br>The following are marked with an alert icon as they are not configured:<br>- Not Configured: Indicates that an zones are not being selected.|ARG(`resources.properties.highAvailability.mode`)|
+|High Availabilty|Indicates whether zones are used. There are three types: Not Applicable, Configured, and Not Configured.<br>The following are marked with an alert icon as they are not configured:<br>- Not Configured: Indicates that an zones are not being selected.|ARG(`resources.properties.highAvailability.mode`)|
+|Replication Role|Represents the database role as primary or as a replica.|ARG(`resources.properties.replicationRole`)|
+|GeoBackup|Indicates whether geo backups are configured. There are three types: enabled, disabled, and not applicable.<br>The following are marked with an alert icon as they are not configured:<br>- disabled: Indicates that geo backups have not been configured. |ARG(`resources.properties.backup.geoRedundantBackup`)|
+|Environment|Represents the value of the `Environment` tag attached to the resource.|ARG(`resources.tags`)|
