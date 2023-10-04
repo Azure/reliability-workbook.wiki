@@ -31,7 +31,7 @@ Inspect the detailed status of each Storage Account.
 |Column|Description|Data source|
 |--------|-------------|-----------|
 |Subscription|Represents the Subscription.|ARG(`resources.subscriptionId`)|
-|Sku Name|Indicates the type (e.g., Storage, File Storage).<br>The following are marked with an alert icon as they are not recommended:<br>- storage: Indicates usage of Storage V1.|ARG(`resources.sku`)|
+|Sku Name|Indicates the type (e.g., Developer, Production).<br>The following are marked with an alert icon as they are not recommended:<br>- storage: Indicates usage of Storage V1.|ARG(`resources.sku`)|
 |Status|Represents the provisioning state.|ARG(`resources.properties.state`)|
 |Location|Indicates the deployment location.|ARG(`resources.location`)|
 |Resource Group|Represents the deployed Resource Group.|ARG(`resources.resourceGroup`)|
