@@ -14,6 +14,7 @@ The Database Workbook allows you to review the types and redundancy of several d
 ## Summary
 
 In the Summary, you can review an overview of non-recommended options on the PostgreSQL databases.
+![image](https://github.com/Azure/reliability-workbook/assets/86477713/586112d4-3e4f-48c5-b788-e16c376e158d)
 
 |Column|Description|Recommendation|
 |--------|-------------|--------|
