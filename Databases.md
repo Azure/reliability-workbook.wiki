@@ -20,9 +20,9 @@ In the Summary, you can review an overview of non-recommended options on the Pos
 |--------|-------------|--------|
 |Resource Total|Represents the total number of resources. The bar below the number indicates the percentage of resources with recommended settings.| - |
 |Failed Status|Indicates the count of databases that have the status of stopped.| - |
-|Non-production SKU|Represents the number of PostgreSQL datbases that are not using production grade sku. |Burstable is considered a development non-production comptuer tier.|
-|No Availability Zone|Indicates the count of datbases that do not span across zones.|Enable high availability first on the database, and then select a zone option. Select a computer tier of General Purpose or Memory Optimized for availabilty zone options.|
-|No High Availability|Indicates the count of databases that do not have high availabilty options enabed.|Enable high availability on the database. Select a computer tier of General Purpose or Memory Optimized for availabilty zone options..|
+|Non-production SKU|Represents the number of PostgreSQL databases that are not using production grade sku. |Burstable is considered a development non-production comptuer tier.|
+|No Availability Zone|Indicates the count of databases that do not span across zones.|Enable high availability first on the database, and then select a zone option. Select a computer tier of General Purpose or Memory Optimized for availability zone options.|
+|No High Availability|Indicates the count of databases that do not have high availability options enabed.|Enable high availability on the database. Select a computer tier of General Purpose or Memory Optimized for availability zone options..|
 |No Geo Backup|Indicates the count of databases that do not have automatic geo redundant backups created.|Configure backups for geo redundancy.|[PostgreSQL](https://github.com/Azure/reliability-workbook/wiki/Databases#postgresql)
 ## Detail of resources
 
@@ -36,8 +36,8 @@ Inspect the detailed status of each Storage Account.
 |Status|Represents the provisioning state.|ARG(`resources.properties.state`)|
 |Location|Indicates the deployment location.|ARG(`resources.location`)|
 |Resource Group|Represents the deployed Resource Group.|ARG(`resources.resourceGroup`)|
-|AvailabiltyZone|Indicates whether zones are used. There are three types: Not Applicable, Configured, and Not Configured.<br>The following are marked with an alert icon as they are not configured:<br>- Not Configured: Indicates that an zones are not being selected.|ARG(`resources.properties.highAvailability.mode`)|
-|High Availabilty|Indicates whether zones are used. There are three types: Not Applicable, Configured, and Not Configured.<br>The following are marked with an alert icon as they are not configured:<br>- Not Configured: Indicates that an zones are not being selected.|ARG(`resources.properties.highAvailability.mode`)|
+|AvailabiltyZone|Indicates whether zones are used. There are three types: Not Applicable, Configured, and Not Configured.<br>The following are marked with an alert icon as they are not configured:<br>- Not Configured: Indicates that zones are not being selected.|ARG(`resources.properties.highAvailability.mode`)|
+|High Availabilty|Indicates whether zones are used. There are four types: Not Applicable, Configured, Same Zone, and Not Configured.<br>The following are marked with an alert icon as they are not configured:<br>- Not Configured: Indicates that zones are not being selected.|ARG(`resources.properties.highAvailability.mode`)|
 |Replication Role|Represents the database role as primary or as a replica.|ARG(`resources.properties.replicationRole`)|
-|GeoBackup|Indicates whether geo backups are configured. There are three types: enabled, disabled, and not applicable.<br>The following are marked with an alert icon as they are not configured:<br>- disabled: Indicates that geo backups have not been configured. |ARG(`resources.properties.backup.geoRedundantBackup`)|
+|GeoBackup|Indicates whether geo backups are configured. There are three types: enabled, disabled, and not applicable. <br>The following are marked with an alert icon as they are not configured:<br>- disabled: Indicates that geo backups have not been configured. |ARG(`resources.properties.backup.geoRedundantBackup`)|
 |Environment|Represents the value of the `Environment` tag attached to the resource.|ARG(`resources.tags`)|
