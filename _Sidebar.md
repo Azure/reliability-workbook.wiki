@@ -14,6 +14,7 @@
 - [[Service Alerts|Service Alerts]]
 
 # For Contributors
+- [[Development flow]]
 - [[Becoming a Contributor|Becoming a Contributor]]
 - [[Workbook Structure|structure]]
 - [[Development Workflow|development-workflow]]
