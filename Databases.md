@@ -26,7 +26,7 @@ In the Summary, you can review an overview of non-recommended options on the Pos
 |No Geo Backup|Indicates the count of databases that do not have automatic geo redundant backups created.|Configure backups for geo redundancy.|[PostgreSQL](https://github.com/Azure/reliability-workbook/wiki/Databases#postgresql)
 ## Detail of resources
 
-Inspect the detailed status of each Storage Account.
+Inspect the detailed status of each PostgreSQL Database.
 ![image](https://github.com/Azure/reliability-workbook/assets/86477713/9a0a4f19-5d42-4c25-988a-f400a4064f7a)
 
 |Column|Description|Data source|
