@@ -9,6 +9,37 @@ The Database Workbook allows you to review the types and redundancy of several d
 * Redis
 * [PostgreSQL](https://github.com/Azure/reliability-workbook/wiki/Databases#postgresql)
 
+# Azure SQL Database
+## Summary
+
+In the Summary, you can review an overview of non-recommended options on the Azure SQL Database.
+![image](https://github.com/Azure/reliability-workbook/assets/86477713/586112d4-3e4f-48c5-b788-e16c376e158d)
+
+|Column|Description|Recommendation|
+|--------|-------------|--------|
+|Resource Total|Represents the total number of resources. The bar below the number indicates the percentage of resources with recommended settings.| - |
+|Failed Status|Indicates the count of databases that have the status of stopped.| - |
+|Non-production SKU|Represents the number of Azure SQL Databases that are not using production grade sku. | |
+|No Availability Zone|Indicates the count of databases that do not span across zones.|Enable high availability first on the database, and then select a zone option.|
+|No GRS Backup|Indicates the count of databases that do not have automatic geo redundant backups created.|Configure backups for geo redundancy.|
+## Detail of resources
+
+Inspect the detailed status of each Azure SQL Database.
+![image](https://github.com/Azure/reliability-workbook/assets/86477713/9a0a4f19-5d42-4c25-988a-f400a4064f7a)
+
+|Column|Description|Data source|
+|--------|-------------|-----------|
+|Subscription|Represents the Subscription.|ARG(`resources.subscriptionId`)|
+|SkuName|Indicates the type (e.g., Developer, Production).<br>The following are marked with an alert icon as they are not recommended:<br>- storage: Indicates usage of Storage V1.|ARG(`resources.sku`)|
+|Kind| - |
+|State|Represents the provisioning state.|ARG(`resources.properties.state`)|
+|Location|Indicates the deployment location.|ARG(`resources.location`)|
+|Resource Group|Represents the deployed Resource Group.|ARG(`resources.resourceGroup`)|
+|AvailabiltyZone|Indicates whether zones are used. There are three types: Not Applicable, Configured, and Not Configured.<br>The following are marked with an alert icon as they are not configured:<br>- Not Configured: Indicates that zones are not being selected.|ARG(`resources.properties.highAvailability.mode`)|
+|Capacity| - |ARG(`resources.properties.xxxxxxx`)|
+|Storage Type| - |
+|Replication Role|Represents the database role as primary or as a replica.|ARG(`resources.properties.replicationRole`)|
+|Environment|Represents the value of the `Environment` tag attached to the resource.|ARG(`resources.tags`)|
 
 # PostgreSQL
 ## Summary
