@@ -2,7 +2,7 @@
 
 The Database Workbook allows you to review the types and redundancy of several database versions. This Workbook focuses solely on the following databases:
 
-* Azure SQL Database
+* [Azure SQL Database](https://github.com/Azure/reliability-workbook/wiki/Databases#azure-sql-database)
 * Azure Synapse Analytics
 * Cosmos DB
 * MySQL
