@@ -13,19 +13,19 @@ The Database Workbook allows you to review the types and redundancy of several d
 ## Summary
 
 In the Summary, you can review an overview of non-recommended options on the Azure SQL Database.
-![image](https://github.com/Azure/reliability-workbook/assets/86477713/586112d4-3e4f-48c5-b788-e16c376e158d)
+![image](https://github.com/Azure/reliability-workbook/assets/86477713/cf9cc048-2f05-4c9b-8085-607be4a5c6c7)
 
 |Column|Description|Recommendation|
 |--------|-------------|--------|
 |Resource Total|Represents the total number of resources. The bar below the number indicates the percentage of resources with recommended settings.| - |
 |Failed Status|Indicates the count of databases that have the status of stopped.| - |
 |Non-production SKU|Represents the number of Azure SQL Databases that are not using production grade sku. | |
-|No Availability Zone|Indicates the count of databases that do not span across zones.|Enable high availability first on the database, and then select a zone option.|
+|No Availability Zone|Indicates the count of databases that do not span across zones.|When configuring the service and compute tier choose the option to enable the database to be zone redundant.|
 |No GRS Backup|Indicates the count of databases that do not have automatic geo redundant backups created.|Configure backups for geo redundancy.|
 ## Detail of resources
 
 Inspect the detailed status of each Azure SQL Database.
-![image](https://github.com/Azure/reliability-workbook/assets/86477713/9a0a4f19-5d42-4c25-988a-f400a4064f7a)
+![image](https://github.com/Azure/reliability-workbook/assets/86477713/15184adf-2db3-4b2b-83b6-197f979f5e27)
 
 |Column|Description|Data source|
 |--------|-------------|-----------|
