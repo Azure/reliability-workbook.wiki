@@ -31,14 +31,14 @@ Inspect the detailed status of each Azure SQL Database.
 |--------|-------------|-----------|
 |Subscription|Represents the Subscription.|ARG(`resources.subscriptionId`)|
 |SkuName|Indicates the type (e.g., Developer, Production).<br>The following are marked with an alert icon as they are not recommended:<br>- storage: Indicates usage of Storage V1.|ARG(`resources.sku`)|
-|Kind| - |
-|State|Represents the provisioning state.|ARG(`resources.properties.state`)|
+|Kind| Indicates the type (e.g., version, service tier, compute tier... ).| ARG(`resources.kind`)|
+|State|Represents the provisioning state.|ARG(`resources.properties.status`)|
 |Location|Indicates the deployment location.|ARG(`resources.location`)|
 |Resource Group|Represents the deployed Resource Group.|ARG(`resources.resourceGroup`)|
-|AvailabiltyZone|Indicates whether zones are used. There are three types: Not Applicable, Configured, and Not Configured.<br>The following are marked with an alert icon as they are not configured:<br>- Not Configured: Indicates that zones are not being selected.|ARG(`resources.properties.highAvailability.mode`)|
-|Capacity| - |ARG(`resources.properties.xxxxxxx`)|
+|AvailabiltyZone|Indicates whether zones are used. There are three types: Not Applicable, Configured, and Not Configured.<br>The following are marked with an alert icon as they are not configured:<br>- Not Configured: Indicates that zones are not being selected.|ARG(`resources.properties.zoneRedundant`)|
+|Capacity| - |ARG(`resources.sku.capacity`)|
 |Storage Type| - |
-|Replication Role|Represents the database role as primary or as a replica.|ARG(`resources.properties.replicationRole`)|
+|Replication Role|Represents the database role as master if the secondary type is not configured.|ARG(`resources.properties.secondaryType`)|
 |Environment|Represents the value of the `Environment` tag attached to the resource.|ARG(`resources.tags`)|
 
 # PostgreSQL
