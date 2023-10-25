@@ -19,7 +19,7 @@ In the Summary, you can review an overview of non-recommended options on the Azu
 |--------|-------------|--------|
 |Resource Total|Represents the total number of resources. The bar below the number indicates the percentage of resources with recommended settings.| - |
 |Failed Status|Indicates the count of databases that have the status of stopped.| - |
-|Non-production SKU|Represents the number of Azure SQL Databases that are not using production grade sku. | |
+|Non-production SKU|Represents the number of Azure SQL Databases that are not using production grade sku. |Upgrade from Basic, Standard or System sku. |
 |No Availability Zone|Indicates the count of databases that do not span across zones.|When configuring the service and compute tier choose the option to enable the database to be zone redundant.|
 |No GRS Backup|Indicates the count of databases that do not have automatic geo redundant backups created.|Configure backups for geo redundancy.|
 ## Detail of resources
@@ -36,8 +36,8 @@ Inspect the detailed status of each Azure SQL Database.
 |Location|Indicates the deployment location.|ARG(`resources.location`)|
 |Resource Group|Represents the deployed Resource Group.|ARG(`resources.resourceGroup`)|
 |AvailabiltyZone|Indicates whether zones are used. There are three types: Not Applicable, Configured, and Not Configured.<br>The following are marked with an alert icon as they are not configured:<br>- Not Configured: Indicates that zones are not being selected.|ARG(`resources.properties.zoneRedundant`)|
-|Capacity| - |ARG(`resources.sku.capacity`)|
-|Storage Type| - |
+|Capacity| Represents the DTU or vCore capacity |ARG(`resources.sku.capacity`)|
+|Storage Type| - |ARG(`resources.properties.storageAccountType`) |
 |Replication Role|Represents the database role as master if the secondary type is not configured.|ARG(`resources.properties.secondaryType`)|
 |Environment|Represents the value of the `Environment` tag attached to the resource.|ARG(`resources.tags`)|
 
