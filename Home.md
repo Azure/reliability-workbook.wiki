@@ -1,7 +1,14 @@
 # Reliability workbook overview
-```
-memo:
-- Link to official documentation
-  - https://learn.microsoft.com/en-us/azure/advisor/advisor-how-to-improve-reliability
-```
-# How to use
+### _Navigation_
+
+- [Reliability workbook](#Reliability workbook)
+    - [_Navigation_](#navigation)
+- [Overview](#overview)
+- [List of assets](#list-of-assets)
+- [Reporting Issues](#reporting-issues)
+  - [Bugs](#bugs)
+  - [Feature requests](#feature-requests)
+- [Trademarks](#trademarks)
+- [Learn More](#learn-more)
+
+---
